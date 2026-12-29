@@ -20,3 +20,4 @@
 
 ## Compilar as ferramentas
 `C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe -platform:x86`, com referência a `ferramentas\dnlib.dll` (resx, borda_patch) e às DLLs do XNA 4 em `C:\Windows\Microsoft.NET\assembly\GAC_32\Microsoft.Xna.Framework*\v4.0_4.0.0.0__842cf8be1de50553\` (DustBorda, xnbfont).
+- Recompilar `DustBorda.dll` muda o SHA-1 dela (o `csc` antigo grava data e GUID); o exe corrigido continua igual. `monta_instalador.py` pega a assinatura nova sozinho.
