@@ -18,6 +18,7 @@ ferramentas/resx.exe dump backup/DustAET.exe analise/en_bruto
 mkdir -p texto/en; for f in analise/en_bruto/*.tsv; do n=$(basename $f); n=${n#Dust.Strings.}; cp $f texto/en/$n; done
 # a textura e as fontes são lidas pelo XNA, a partir de uma pasta content com os originais
 mkdir -p backup/content/Fonts backup/content/gfx/ui; cp backup/Fonts/*.xnb backup/content/Fonts/; cp backup/gfx/ui/hud_elements_1.xnb backup/content/gfx/ui/
-ferramentas/xnbfont.exe dump backup/content/Fonts analise/fonts BigFont SmallFont SmallFontNoKern
-ferramentas/xnbfont.exe tex backup/content analise/tex gfx/ui/hud_elements_1
+mkdir -p imagens/fontes imagens/hud
+ferramentas/xnbfont.exe dump "$(cygpath -w "$PWD/backup/content/Fonts")" analise/fonts BigFont SmallFont SmallFontNoKern
+ferramentas/xnbfont.exe tex "$(cygpath -w "$PWD/backup/content")" analise/tex gfx/ui/hud_elements_1
 echo "pronto: backup/, texto/en/, analise/fonts/, analise/tex/"
