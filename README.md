@@ -49,6 +49,8 @@ Tudo o que é preciso para refazer ou corrigir a tradução, menos os arquivos d
 
 Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
 
+Guia na Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3866137582
+
 ## Como refazer a tradução a partir daqui
 
 Requer Windows, Git Bash, Python 3.12 (`pip install -r requirements.txt`), Inno Setup 6, o XNA Framework 4.0 (vem com o jogo) e o jogo instalado pela Steam.
