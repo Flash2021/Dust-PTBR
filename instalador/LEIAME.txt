@@ -1,0 +1,59 @@
+﻿DUST: AN ELYSIAN TAIL - TRADUÇÃO PT-BR v1.0
+===============================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/Dust-PTBR
+
+Jogo original: Dust: An Elysian Tail, da Humble Hearts (versão Steam).
+
+O QUE É INSTALADO
+Todos os textos do jogo em português: falas da história e dos
+personagens, legendas das cenas em vídeo, missões, itens, receitas,
+bilhetes, mapa, lojas, menus, opções, controles, tutoriais, avisos e
+conquistas. As fontes do jogo ganharam as letras ã, õ, Ã, Õ e Ô, e o
+HUD de combate (CORRENTE!!!, DANO TOTAL!!!, INIMIGO, +BÔNUS) foi
+refeito com a mesma letra do original.
+
+Foi feita a partir do inglês, o idioma original, sem cortes nem
+suavizações. As vozes continuam em inglês, com todas as falas
+legendadas em português.
+
+Continuam no original: o logotipo, os créditos e o que a Steam mostra
+fora do jogo.
+
+O jogo salvo e as conquistas da Steam não são afetados.
+
+CORREÇÃO DA TELA CHEIA
+Em PCs atuais, a tela cheia original do jogo fica toda branca. O
+instalador corrige isso: a opção Tela Cheia passa a usar uma janela
+sem borda do tamanho do monitor, que fica igual a uma tela cheia.
+Alt direito + Enter e a opção Tela Cheia em Configurações (confirmando
+com o botão de ok) alternam entre tela cheia e janela, como antes.
+Para isso o DustAET.exe é trocado por uma versão modificada e é
+acrescentado o arquivo DustBorda.dll.
+
+COMO ESCOLHER O PORTUGUÊS
+O jogo usa o idioma do Windows: com o Windows em português, ele já abre
+em português.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "DustAET.exe" (ou clique em Procurar e selecione o executável na
+   pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa. Ele guarda uma cópia dos arquivos
+originais (cerca de 3 MB) para poder desinstalar.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Dust: An Elysian Tail - Tradução PT-BR".
+Os arquivos do jogo voltam a ser os originais, e os arquivos novos
+(a pasta pt e o DustBorda.dll) são apagados.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, basta executar o instalador de novo.
+Se ele disser que um arquivo não é da versão esperada, o jogo recebeu
+uma atualização e a tradução precisa ser ajustada.

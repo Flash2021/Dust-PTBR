@@ -1,0 +1,12 @@
+000_000=Ah, oi! Vocês são novos. São viajantes?
+000_010=Será que vocês podem me ajudar? Não consigo achar o meu irmãozinho, o Corbin.
+000_020=Ele não está na vila?
+000_030=Não, ele não está aqui!  Não consigo achar ele, e já procurei em absolutamente todo lugar!
+000_040=Não se preocupe, vou ficar de olho para ver se o encontro. Qual é o seu nome?
+000_050=Meu nome é Colleen. Ah, e se ele saiu da vila? Ele pode se machucar!
+000_060=Calma, Colleen, eu vou procurá-lo. Onde você o viu pela última vez?
+000_070=Acho que ele estava fazendo alguma coisa para o Sr. Gianni, mas, sempre que eu pergunto do Corbin, ele diz que está ocupado demais. Eu não gosto nem um pouco daquele cara.
+000_080=Gianni, é? Certo, espere aqui.
+001_000=Se você achar o Corbin, por favor, traga ele para casa! Estou ficando muito preocupada com ele!
+002_000=Muito obrigada por trazer o Corbin de volta! Vou garantir que ele não fuja de novo.
+002_010=Bom, não seja muito dura com ele, Colleen, ele passou por muita coisa. Cuide-se.

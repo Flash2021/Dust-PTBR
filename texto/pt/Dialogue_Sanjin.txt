@@ -1,0 +1,8 @@
+000_000=Ah, você chegou bem na hora, Mithrarin. Meu nome é Sanjin - sou o que vocês chamariam de... engenheiro-chefe, acho que é esse o termo.
+000_010=O Ancião disse que você precisava de ajuda?
+000_020=Sim, de fato. Nas cavernas lá embaixo, montamos máquinas para fornecer energia e água ao acampamento. Infelizmente, a atividade sísmica desligou os dois sistemas, então precisamos fazê-los funcionar de novo.
+000_030=Tenho estado bastante ocupado cuidando dos preparativos para a batalha, então, se puder, eu agradeceria se você descesse lá para examinar os geradores.
+000_040=Claro, Sanjin. Vou dar uma olhada.
+000_050=Obrigado. Você vai precisar religar o gerador e a bomba d'água quando estiver lá embaixo. Vamos precisar dos dois sistemas funcionando se quisermos ter alguma chance contra o General Gaius.
+001_000=Mithrarin, por favor, encontre um jeito de religar o gerador e a bomba d'água nas cavernas lá embaixo.
+002_000=Excelente trabalho, Mithrarin. Agora que os sistemas de energia e de água estão funcionando de novo, podemos resistir aos soldados do Gaius! Você salvou muitas vidas hoje.

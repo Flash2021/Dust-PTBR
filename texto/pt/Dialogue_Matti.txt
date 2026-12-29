@@ -1,0 +1,11 @@
+000_000=Oi, Matti. Prazer em conhecer você.
+000_010=*resmungo*
+000_020=Tá certo, então.
+001_000=Como vai, Matti?
+001_010=Ótimo! Isso é simplesmente fantástico.
+002_000=Quais são as novidades, Matti?
+002_010=Vou fazer questão de espalhar a boa notícia.
+003_000=Como andam os negócios, Matti?
+003_010=Que bom ouvir isso, que bom.
+004_000=Ei, Matti. Então, sobre a sua irmã-?
+004_010=Pois bem! Fico feliz que a gente teve essa conversa.

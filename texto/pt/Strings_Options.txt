@@ -1,0 +1,66 @@
+AutoAdvanceTitle=Avanço Automático:
+AutoAdvance=Ativa ou não o avanço automático dos diálogos. Recomendado (Desligado) para idiomas que não sejam o inglês e para pessoas com deficiência auditiva.\r\nPadrão = (Ligado).\n
+AutoFire1=Ataque Automático corpo a corpo e de projéteis para jogar com mais facilidade.\r\nSempre ativado na dificuldade Casual.
+AutoFire2=Ativa / Desativa o Ataque Automático corpo a corpo e de projéteis para jogar com mais facilidade.\r\nPadrão = (Desligado).
+AutoFireTitle=Ataque Automático:
+AutoHeal1=Consome automaticamente os itens coletados quando necessário.\r\nSempre ativado na dificuldade Casual.
+AutoHeal2=Escolha entre consumir automaticamente os itens de cura ao pegá-los, quando necessário (Ligado), ou sempre guardá-los no inventário para se curar manualmente (Desligado).\r\nPadrão = (Desligado).
+AutoHealTitle=Cura Automática:
+AutoLevel1=Distribui automaticamente as Gemas de Habilidade.\r\nSempre ativado na dificuldade Casual.
+AutoLevel2=Ativa / Desativa a distribuição automática das Gemas de Habilidade. Recomendado (Desligado) para quem quer personalizar o estilo de jogo, e (Ligado) para quem tem mais interesse em exploração e na história.\r\nPadrão = (Desligado).
+AutoLevelTitle=Nível Automático:
+Cheating=Não seria trapaça mudar a dificuldade quando você já está morto?
+ColorBlindTitle=Modo Daltônico:
+ColorBlind=Ativa / Desativa o modo daltônico. Quando ativado, a Fidget indica a cor dos Portões de Ressonância.\r\nPadrão = (Desligado).
+Difficulty0=Casual
+Difficulty1=Normal
+Difficulty2=Difícil
+Difficulty3=Hardcore
+DifficultyChange=Muda a dificuldade atual.\r\nVocê está jogando na dificuldade ([CURRENTDIFFICULTY]).\r\n\r\nObserve que baixar a dificuldade pode impedir que você ganhe Conquistas do final do jogo.
+DifficultyTitle=Dificuldade:
+HUDControls=[LTHUMB] Mover     [RTHUMB] Escala     [Y] Status dos Inimigos\r\n[X] Padrão    [A] Aceitar    [B] Cancelar
+MusicTitle=Volume da Música:
+Music=Ajusta o volume da música.\r\nPadrão = (100%).
+Off=Não
+On=Sim
+PCBlurTitle=Profundidade de Campo:
+PCBlur=Ativa ou não o desfoque dos elementos distantes do cenário. Ative para uma experiência mais imersiva, desative para um desempenho melhor.\r\nPadrão = (Ligado).
+PCControlsOption0=Controle de Xbox 360
+PCControlsOption1=Só Teclado
+PCControlsOption2=Mouse e Teclado
+PCControlsTitle=Tipo de Controle:
+PCControls=Dust: An Elysian Tail detecta automaticamente o seu método de controle e mostra a interface de acordo com ele.
+PCCustomizeCol0=Comando
+PCCustomizeCol1=Teclado
+PCCustomizeCol2=Mouse
+PCCustomizeHelp0=Clique com o botão esquerdo ou aperte (Enter) para definir uma tecla, ou aperte (Delete) para limpar o comando destacado.
+PCCustomizeHelp1=Aperte qualquer tecla para defini-la para este comando...
+PCCustomizeRestore=Restaurar Padrões
+PCCustomizeTitle=Personalizar Mouse e Teclado
+PCDisabled=Desligado
+PCEnabledLocked=Bloqueado
+PCEnabled=Ligado
+PCFullScreen=Alterna entre o modo Tela Cheia e Janela.
+PCFullscreenTitle=Tela Cheia:
+PCHUDControls1=[MOUSEL] Mover     [MOUSER] Escala
+PCHUDControls2=Status dos Inimigos
+PCHUDControlsKeyboard=[LTHUMB] Mover     '+,-' Escala     [Y] Status dos Inimigos\r\n[X] Padrão    [A] Aceitar    [B] Cancelar
+PCPortraitOption0=Normal
+PCPortraitOption1=Alta
+PCPortraitTitle=Qualidade dos Retratos:
+PCPortrait=Retratos de alta qualidade usam a arte dos personagens sem compressão durante as conversas, com um visual melhor. Observe que isso consome bastante memória, e o jogo passa a usar retratos comprimidos se for necessário.\r\nPadrão = (Normal).
+PCPostProcessTitle=Pós-processamento:
+PCPostProcess=Ativa ou não o brilho de pós-processamento, o desfoque de movimento e os efeitos de refração. Ative para uma experiência mais imersiva, desative para um desempenho melhor.\r\nPadrão = (Ligado).
+PCResolutionConfirm=Aceitar estas configurações de vídeo?
+PCResolutionTitle=Resolução:
+PCResolution=Ajusta a resolução do vídeo.
+PCStutterTitle=Atualização Variável:
+PCStutter=Ative este recurso se houver microtravamentos perceptíveis durante o jogo, normalmente causados por uma diferença nas taxas de atualização. Observe que isso exige uma CPU multinúcleo e uma GPU rápidas para funcionar bem, e pode causar problemas em máquinas mais lentas.\r\nPadrão = (Desligado).
+PCWeatherTitle=Efeitos de Clima:
+PCWeather=Ativa ou não as partículas de efeitos de clima. Ative para uma experiência mais imersiva, desative para um desempenho melhor.\r\nPadrão = (Ligado).
+RumbleTitle=Vibração:
+Rumble=Ativa ou não a vibração do controle.\r\nPadrão = (Ligado).
+SettingsControls=[LTHUMB] Ajustar    [X] Padrão    [A] Aceitar    [B] Cancelar
+SettingsTitle=Configurações
+SoundTitle=Volume do Som:
+Sound=Ajusta o volume dos efeitos sonoros, dos diálogos e das cenas.\r\nPadrão = (100%).

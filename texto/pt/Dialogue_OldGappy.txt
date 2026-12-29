@@ -1,0 +1,15 @@
+000_000=Ora, boa noite, rapazote!
+000_010=Como é que alguém sabe que horas são aqui embaixo!?
+000_020=Fiquei sabendo que ocês dois tão ajudando o PoPop. Ele tá muito mal.
+000_030=É uma pena o que aconteceu com o PoPop. Mas, mesmo assim, a gente é eternamente grato pelo que ocês fizeram.
+001_000=Com licença, meus amigos. Espero que num se importem, mas eu tenho que voltar a procurar.
+001_010=Você perdeu alguma coisa?
+001_020=Na verdade, perdi. Devo ter deixado a porteira aberta, porque o meu rebanho de ovelhas parece que se desgarrou.
+001_030=Tenho medo que umas delas tenham passado da beirada da cidade.
+001_040=Vou ficar de olho nelas.
+001_050=Ora, obrigado, filho! Tem seis delas por aí em algum lugar. Pode acreditar, elas vão levar um belo de um sermão quando eu puser as mãos nelas!
+002_000=Se ocê achar as minhas seis ovelhas, eu fico muito agradecido. Ocê vai reconhecer elas pela lã brilhante.
+003_000=Achamos as suas ovelhas, Gappy. Elas não pareciam muito preocupadas por estarem perdidas.
+003_010=Sinceramente, não faço ideia de como você carregou essas coisas por aí.
+003_020=Obrigado, filho! Ocês são gente boa! Toma, pega um pouco de lã do meu rebanho. Pode confiar, isso aqui é coisa fina!
+004_000=Ocê tá fazendo o bem neste mundo, filho. Gente que nem ocê é sempre bem-vinda aqui em Mudpot.

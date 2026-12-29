@@ -1,0 +1,14 @@
+# nada do jogo entra no repositório: scripts/prepara.sh tira tudo do jogo instalado
+backup/
+analise/
+saida/
+texto/en/
+teste_inst/
+venv/
+__pycache__/
+instalador/arquivos/
+instalador/saida/
+instalador/patch/
+instalador/imagens/wizard.bmp
+instalador/imagens/wizard_pequena.bmp
+imagens/

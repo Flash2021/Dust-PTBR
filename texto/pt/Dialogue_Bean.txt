@@ -1,0 +1,6 @@
+000_000=Muito obrigado pela ajuda! Por favor, fiquem à vontade.
+000_010=Como vocês dois estão se aguentando?
+000_020=Não se preocupe com a gente. Não estou com pressa nenhuma de enfrentar um gigante, mas acho que estamos a salvo.
+001_000=Por favor, faça uma pausa. Você mereceu.
+001_010=Agradeço a oferta, mas vai demorar até eu poder descansar.
+002_000=Obrigado de novo.

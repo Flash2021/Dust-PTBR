@@ -1,0 +1,7 @@
+Chapter_0=Despertar
+Chapter_1=Destino
+Chapter_2=Escuridão
+Chapter_3=Amor
+Chapter_4=Revelação
+Chapter_5=Lenda
+Title=Capítulo
